@@ -1,0 +1,370 @@
+/* ==============================================
+   ESTILOS GERAIS - Configurações básicas da página
+   ============================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    /* DUAS FONTES DIFERENTES: Arial para texto e Georgia para títulos */
+    font-family: Arial, sans-serif; /* Primeira fonte */
+    line-height: 1.6;
+    color: #2d5a27;
+    background-color: #f9f9f9;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* ==============================================
+   HEADER E NAVEGAÇÃO - Menu principal do site
+   ============================================== */
+header {
+    background-color: #2d5a27; /* Cor primária da paleta */
+    color: white;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h1 {
+    /* SEGUNDA FONTE DIFERENTE para o logo */
+    font-family: Georgia, 'Times New Roman', serif; /* Segunda fonte */
+    font-size: 28px; /* TAMANHO DE FONTE 1 */
+    font-weight: bold;
+    color: #8bc34a; /* Cor secundária da paleta */
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #8bc34a;
+}
+
+/* ==============================================
+   SEÇÃO HERO - Banner principal da landing page
+   ============================================== */
+.hero {
+    background-color: #e8f5e9;
+    text-align: center;
+    padding: 80px 0;
+}
+
+.hero h1 {
+    font-family: Georgia, 'Times New Roman', serif; /* Segunda fonte nos títulos */
+    font-size: 36px; /* TAMANHO DE FONTE 2 */
+    color: #2d5a27;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px; /* TAMANHO DE FONTE 3 */
+    color: #555;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* ==============================================
+   SEÇÕES DO CONTEÚDO - Estilos para todas as seções
+   ============================================== */
+section {
+    padding: 60px 0;
+}
+
+/* Aplicando cores alternadas manualmente nas seções */
+#quem-somos {
+    background-color: #f0f7ee; /* Cor terciária da paleta */
+}
+
+#produtos {
+    background-color: #f9f9f9;
+}
+
+#time {
+    background-color: #f0f7ee; /* Cor terciária da paleta */
+}
+
+#faq {
+    background-color: #f9f9f9;
+}
+
+#contato {
+    background-color: #f0f7ee; /* Cor terciária da paleta */
+}
+
+section h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #2d5a27;
+    font-family: Georgia, 'Times New Roman', serif; /* Segunda fonte */
+    font-size: 32px;
+}
+
+/* ==============================================
+   SEÇÃO QUEM SOMOS - Apresentação da empresa
+   ============================================== */
+#quem-somos p {
+    font-size: 16px;
+    line-height: 1.8;
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 30px;
+}
+
+/* ==============================================
+   SEÇÃO PRODUTOS - Tabela de produtos e serviços
+   ============================================== */
+.image-container {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.section-image {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background-color: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+th, td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #2d5a27; /* Cor primária */
+    color: white;
+    font-weight: bold;
+}
+
+tr:hover {
+    background-color: #f0f7ee; /* Cor terciária */
+}
+
+/* ==============================================
+   SEÇÃO TIME - Apresentação da equipe com GRID
+   ============================================== */
+#time ul {
+    list-style: none;
+    /* GRID LAYOUT para organização responsiva dos membros */
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+#time li {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* ==============================================
+   SEÇÃO FAQ - Perguntas frequentes com listas aninhadas
+   ============================================== */
+#faq ul {
+    list-style: none;
+}
+
+#faq li {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+#faq strong {
+    display: block;
+    margin-bottom: 10px;
+    color: #2d5a27;
+    font-size: 18px;
+}
+
+#faq ul ul {
+    margin-top: 10px;
+    padding-left: 20px;
+}
+
+#faq ul ul li {
+    background-color: transparent;
+    padding: 5px 0;
+    margin-bottom: 5px;
+    list-style-type: disc;
+    box-shadow: none;
+}
+
+/* ==============================================
+   SEÇÃO CONTATO - Formulário de contato
+   ============================================== */
+form {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #2d5a27;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-family: Arial, sans-serif;
+}
+
+button {
+    background-color: #2d5a27; /* Cor primária */
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    font-family: Georgia, 'Times New Roman', serif; /* Segunda fonte */
+}
+
+button:hover {
+    background-color: #3a6b33;
+}
+
+/* ==============================================
+   FOOTER - Rodapé com links sociais usando FLEX
+   ============================================== */
+footer {
+    background-color: #2d5a27; /* Cor primária */
+    color: white;
+    padding: 30px 0;
+    text-align: center;
+}
+
+.social-links {
+    margin-bottom: 20px;
+    /* FLEXBOX para alinhamento dos links sociais */
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.social-links a {
+    color: white;
+    font-size: 16px;
+    text-decoration: none;
+    padding: 8px 16px;
+    border: 1px solid white;
+    border-radius: 4px;
+    transition: all 0.3s;
+}
+
+.social-links a:hover {
+    color: #8bc34a; /* Cor secundária */
+    border-color: #8bc34a;
+}
+
+/* ==============================================
+   RESPONSIVIDADE - Adaptação para mobile e tablet
+   ============================================== */
+@media (max-width: 768px) {
+    /* Menu vira coluna no mobile */
+    nav .container {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    nav ul {
+        margin-top: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    nav ul li {
+        margin: 5px 10px;
+    }
+    
+    .hero h1 {
+        font-size: 28px;
+    }
+    
+    section h2 {
+        font-size: 24px;
+    }
+    
+    /* Grid vira uma coluna no mobile */
+    #time ul {
+        grid-template-columns: 1fr;
+    }
+    
+    /* Links sociais empilhados no mobile */
+    .social-links {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .social-links a {
+        width: 150px;
+        text-align: center;
+        margin: 5px 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero {
+        padding: 60px 0;
+    }
+    
+    .hero h1 {
+        font-size: 24px;
+    }
+    
+    #contato form {
+        padding: 20px;
+    }
+}
